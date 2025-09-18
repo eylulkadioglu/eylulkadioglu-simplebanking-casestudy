@@ -1,3 +1,12 @@
+# Simple Banking Case Study (Solution)
+
+This is my completed implementation for the SimpleBanking assignment using Java Spring Boot.  
+I implemented the domain model (Account, Transaction, DepositTransaction, WithdrawalTransaction, InsufficientBalanceException), service layer, and REST endpoints (credit, debit, getAccount).  
+
+All provided tests are passing.  
+I also validated endpoints with curl as described in the original README below.
+
+
 # Getting Started with Simple Banking (Estimated duration 1-3 hours)
 
 In this assignment you will build a banking service that can handle any number of transactions for bank accounts. The service is part of a larger collection of services that model the inner workings of a bank. The services for the "bank account" provide a simple model of how bank accounts might work in an overly simplified world.
